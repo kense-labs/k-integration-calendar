@@ -1,6 +1,6 @@
 # k-integration-calendar
 
-K0596 · 日历服务接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0596 · 日历服务接口 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 日历服务 events.list 时间窗与 syncToken 增量同步：校验 timeMin < timeMax、识别 410 Gone 全量重置与 429 退避。
 
@@ -11,7 +11,7 @@ K0596 · 日历服务接口 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import integration_calendar;`：
 
 ```sh
-k add kense-labs/k-integration-calendar --version "^0.1.0"
+k add kense-labs/k-integration-calendar --version "^0.1.1"
 k lock
 k audit
 ```
