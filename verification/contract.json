@@ -1,0 +1,8 @@
+{
+  "scope": "日历服务 events.list 时间窗与 syncToken 增量同步：校验 timeMin < timeMax、识别 410 Gone 全量重置与 429 退避。",
+  "domain": "起止时间窗、HTTP 状态 200/410/429、事件分页与重试时间组合。",
+  "mutant": [
+    "time_min >= time_max",
+    "time_min > time_max"
+  ]
+}
