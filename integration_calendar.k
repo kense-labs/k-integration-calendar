@@ -1,6 +1,6 @@
 namespace integration_calendar;
 import std;
-import .internal.core;
+import .internal.integration_calendar_core;
 
 struct CalendarEventsPage {
     ok:                bool = false,
@@ -37,7 +37,7 @@ fn list_events(
         let w = if retry_after > 0 { retry_after } else { 1 };
         return CalendarEventsPage { ok: false, rc: 3, retry_after_sec: w, .. };
     }
-    let take = core::min_i64(avail_events, max_results);
+    let take = integration_calendar_core::min_i64(avail_events, max_results);
     return CalendarEventsPage {
         ok:                true,
         rc:                0,
