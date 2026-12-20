@@ -19,5 +19,12 @@ fn main() {
     // 03: terminal page
     let r2 = integration_calendar::list_events(100, 101, 5, 10, 200, 0);
     assert(r2.ok && r2.events == 5 && !r2.has_more);
+    // diagnostic coverage
+    assert(integration_calendar::calendar_diagnostic(0) == "ok");
+    assert(integration_calendar::calendar_diagnostic(1) == "invalid_time_window_or_limit");
+    assert(integration_calendar::calendar_diagnostic(2) == "sync_token_expired_410_full_resync");
+    assert(integration_calendar::calendar_diagnostic(3) == "calendar_rate_limited_429");
+    assert(integration_calendar::calendar_diagnostic(99) == "unknown_calendar_error");
+    assert(integration_calendar::calendar_diagnostic(-1) == "unknown_calendar_error");
     print("E2E OK");
 }
