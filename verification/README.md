@@ -1,6 +1,6 @@
 # 有限域契约验证
 
-- 实现提交 `213513f310e1107c8604de21477cdab2d31ac604`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `d510dcedccd72a5bc2a66244eaf73c84e7a63938`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为日历服务 events.list 时间窗与 syncToken 增量同步：校验 timeMin < timeMax、识别 410 Gone 全量重置与 429 退避。
 - [独立判据及枚举](model.k) 生成 9 个观察值，期望为真的有 1 个，为假的有 8 个。
 - 输入边界为起止时间窗、HTTP 状态 200/410/429、事件分页与重试时间组合。
