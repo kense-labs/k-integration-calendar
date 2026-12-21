@@ -11,7 +11,7 @@ struct CalendarEventsPage {
     retry_after_sec:   i64  = 0,
 }
 
-fn calendar_diagnostic(rc: i64) -> const u8[:] {
+inline fn calendar_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_time_window_or_limit"; }
     if rc == 2 { return "sync_token_expired_410_full_resync"; }
@@ -19,7 +19,7 @@ fn calendar_diagnostic(rc: i64) -> const u8[:] {
     return "unknown_calendar_error";
 }
 
-fn list_events(
+inline fn list_events(
     time_min:     i64,
     time_max:     i64,
     avail_events: i64,
